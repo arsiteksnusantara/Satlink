@@ -29,5 +29,8 @@ This project is built as a lightweight, native desktop application using:
 * **[BASS Audio Library](http://www.un4seen.com/):** For real-time procedural audio generation and hardware-level sound control.
 * **SQLite3:** Embedded database handling dynamic celestial targets, player wallets, upgrade scaling, and transmission logs.
 
+## Installation
+Don't want to build from source? Get it directly from the Microsoft Store:
 
+[![Download from Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NN58GRXVFV8?hl=en-us&gl=ID&ocid=pdpshare)
 
