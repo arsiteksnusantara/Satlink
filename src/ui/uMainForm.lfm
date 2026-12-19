@@ -351,6 +351,7 @@ object frmMain: TfrmMain
       Caption = 'Help'
       object MenuItem4: TMenuItem
         Caption = 'Tutorial (PDF)'
+        OnClick = MenuItem4Click
       end
       object mnAbout: TMenuItem
         Caption = 'About'

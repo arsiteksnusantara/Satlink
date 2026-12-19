@@ -5,7 +5,7 @@ unit uMainForm;
 interface
 
 uses
-  Classes, SysUtils, Math,
+  Classes, SysUtils, Math,  LCLIntf,
   Forms, Controls, Graphics, Dialogs, ExtCtrls, StdCtrls,
   ComCtrls, Menus,  BGRABitmap, BGRABitmapTypes,
   uGameEngine, uConfigManager, uTelemetryManager, uDataModule,
@@ -50,6 +50,7 @@ type
     procedure FormShow(Sender: TObject);
     procedure GameLoopTimerTimer(Sender: TObject);
     procedure MenuItem3Click(Sender: TObject);
+    procedure MenuItem4Click( Sender: TObject) ;
     procedure mnAboutClick(Sender: TObject);
     procedure pbRadarOKPaint(Sender: TObject);
     procedure pbTerminalPaint(Sender: TObject);
@@ -260,6 +261,11 @@ end;
 procedure TfrmMain.MenuItem3Click(Sender: TObject);
 begin
   Application.Terminate;
+end;
+
+procedure TfrmMain.MenuItem4Click( Sender: TObject) ;
+begin
+  OpenDocument(ExtractFilePath(Application.ExeName ) + 'doc/Tutorial_Satlink.pdf');
 end;
 
 procedure TfrmMain.mnAboutClick(Sender: TObject);

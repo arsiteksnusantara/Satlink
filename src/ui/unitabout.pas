@@ -43,14 +43,14 @@ implementation
 
 procedure TFormAbout.FormCreate(Sender: TObject);
 begin
-  Self.Caption := 'Tentang Aplikasi';
+  Self.Caption := 'About Me';
 
 
 end;
 
 procedure TFormAbout.lbLinkClick(Sender: TObject);
 begin
-  OpenDocument('https://github.com/CodeInPas?tab=repositories');
+  OpenDocument('https://github.com/arsiteksnusantara?tab=repositories');
 end;
 
 procedure TFormAbout.BtnCloseClick(Sender: TObject);

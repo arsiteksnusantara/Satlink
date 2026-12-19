@@ -265,9 +265,9 @@ object FormAbout: TFormAbout
     TabOrder = 1
   end
   object LblTech: TLabel
-    Left = 8
+    Left = 7
     Height = 15
-    Top = 264
+    Top = 280
     Width = 202
     Caption = 'Dibangun dengan Lazarus Freepascal'
     Font.CharSet = ANSI_CHARSET
@@ -280,7 +280,7 @@ object FormAbout: TFormAbout
   object LblCopyright: TLabel
     Left = 7
     Height = 15
-    Top = 280
+    Top = 295
     Width = 301
     Caption = 'Copyright © 2026. Hak Cipta dilindungi Undang-Undang'
     Font.CharSet = ANSI_CHARSET
@@ -292,7 +292,7 @@ object FormAbout: TFormAbout
   object BtnClose: TButton
     Left = 375
     Height = 30
-    Top = 264
+    Top = 280
     Width = 76
     Caption = 'Tutup'
     Default = True
@@ -303,9 +303,9 @@ object FormAbout: TFormAbout
     Cursor = crHandPoint
     Left = 8
     Height = 15
-    Top = 240
-    Width = 163
-    Caption = 'https://github.com/CodeInPas'
+    Top = 264
+    Width = 198
+    Caption = 'https://github.com/arsiteksnusantara'
     Font.Color = clBlue
     ParentFont = False
     OnClick = lbLinkClick
