@@ -29,10 +29,5 @@ This project is built as a lightweight, native desktop application using:
 * **[BASS Audio Library](http://www.un4seen.com/):** For real-time procedural audio generation and hardware-level sound control.
 * **SQLite3:** Embedded database handling dynamic celestial targets, player wallets, upgrade scaling, and transmission logs.
 
-## 🚀 Getting Started
 
-### Prerequisites
-1. **Lazarus IDE** (v2.2.6 or higher recommended).
-2. **BGRABitmap** package installed via Online Package Manager (OPM) in Lazarus.
-3. Windows/Linux environment.
 
