@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="SatLink.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos Y="24"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmMain"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="280"/>
+        <CursorPos X="69" Y="295"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/engine/uGameEngine.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="10"/>
+        <TopLine Value="119"/>
+        <CursorPos X="20" Y="134"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/engine/uTelemetryManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="12"/>
+        <TopLine Value="164"/>
+        <CursorPos X="5" Y="194"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/engine/uVectorMath.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="69"/>
+        <CursorPos X="5" Y="99"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/data/uDataModule.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="GameDataModule"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="DataModule"/>
+        <EditorIndex Value="11"/>
+        <TopLine Value="441"/>
+        <CursorPos X="28" Y="456"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/config/uConfigManager.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="105"/>
+        <CursorPos X="49" Y="120"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/engine/bass.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="BASS"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="778"/>
+        <CursorPos X="10" Y="795"/>
+        <UsageCount Value="48"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/udecryptform.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmDecrypt"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="uDecryptForm"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="157"/>
+        <CursorPos X="5" Y="187"/>
+        <UsageCount Value="46"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmUpgrade"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="uUpgradeForm"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="117"/>
+        <CursorPos X="3" Y="144"/>
+        <UsageCount Value="43"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/ulogviewerform.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmLogViewer"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="uLogViewerForm"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="3" Y="52"/>
+        <UsageCount Value="43"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/unitabout.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormAbout"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="UnitAbout"/>
+        <EditorIndex Value="7"/>
+        <CursorPos X="13" Y="15"/>
+        <UsageCount Value="23"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="../../../../../../LazarusFPC/components/opm/packages/BGRABitmap/bgrabitmap/bgradefaultbitmap.pas"/>
+        <UnitName Value="BGRADefaultBitmap"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3857"/>
+        <CursorPos X="13" Y="3863"/>
+        <UsageCount Value="21"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/udecryptform.lfm"/>
+        <EditorIndex Value="9"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/data/uDataModule.lfm"/>
+        <EditorIndex Value="14"/>
+        <TopLine Value="44"/>
+        <CursorPos X="4" Y="74"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/uMainForm.lfm"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="21"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/uupgradeform.lfm"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="73"/>
+        <CursorPos X="4" Y="103"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/ui/ulogviewerform.lfm"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="57"/>
+        <CursorPos X="4" Y="87"/>
+        <UsageCount Value="19"/>
+        <DefaultSyntaxHighlighter Value="LFM"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="src/ui/udecryptform.lfm"/>
+        <Caret Line="8" Column="48"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/uGameEngine.pas"/>
+        <Caret Line="270" Column="80" TopLine="265"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/uTelemetryManager.pas"/>
+        <Caret Line="170" Column="55" TopLine="165"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="156" Column="61" TopLine="155"/>
+      </Position>
+      <Position>
+        <Filename Value="src/data/uDataModule.pas"/>
+        <Caret Line="438" Column="59" TopLine="426"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/udecryptform.pas"/>
+        <Caret Line="154" Column="49" TopLine="154"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="697" Column="5" TopLine="668"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="12" Column="44"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="175" Column="15" TopLine="166"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="176" Column="15" TopLine="167"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="177" Column="15" TopLine="168"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="178" Column="15" TopLine="169"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="179" Column="15" TopLine="170"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="180" Column="15" TopLine="171"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="12" Column="54"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="263" Column="24" TopLine="261"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="272" Column="15" TopLine="261"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/ulogviewerform.pas"/>
+        <Caret Line="61" Column="41" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <Caret Line="147" Column="5" TopLine="118"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <Caret Line="144" Column="13" TopLine="118"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <Caret Line="129" Column="51" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <Caret Line="123" Column="67" TopLine="119"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="381" Column="92" TopLine="369"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uMainForm.pas"/>
+        <Caret Line="718" Column="57" TopLine="703"/>
+      </Position>
+      <Position>
+        <Filename Value="src/ui/uupgradeform.pas"/>
+        <Caret Line="147" Column="5" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/bass.pas"/>
+        <Caret Line="912" Column="2" TopLine="894"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/bass.pas"/>
+        <Caret Line="40" Column="38" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/bass.pas"/>
+        <Caret Line="115" Column="6" TopLine="100"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/bass.pas"/>
+        <Caret Line="793" Column="10" TopLine="778"/>
+      </Position>
+      <Position>
+        <Filename Value="src/engine/bass.pas"/>
+        <Caret Line="795" Column="10" TopLine="778"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
